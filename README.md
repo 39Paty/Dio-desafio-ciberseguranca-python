@@ -1,6 +1,6 @@
 #  Projeto Prático: Simulação de Ameaças e Defesa Cibernética
 
-> **⚠️ AVISO DE ÉTICA E RESPONSABILIDADE:**
+> ** AVISO DE ÉTICA E RESPONSABILIDADE:**
 > Este projeto foi desenvolvido estritamente para fins **EDUCACIONAIS**. O objetivo é entender a mecânica de funcionamento de malwares para fortalecer estratégias de defesa. O uso dessas técnicas sem autorização em sistemas de terceiros é ilegal e antiético. Todo o desenvolvimento foi realizado em ambiente controlado.
 
 ---
@@ -43,4 +43,8 @@ A principal lição deste desafio é que a segurança deve ser feita em camadas:
 2. Para o Ransomware: `python3 ransomware.py`
 3. Para o Keylogger: `python3 keylogger.py
 
-[VÍDEO DE DEMONSTRAÇÃO AQUI]`
+[     
+
+https://github.com/user-attachments/assets/e057c64c-4064-4d26-b4d6-9298d8b52b37
+
+]
