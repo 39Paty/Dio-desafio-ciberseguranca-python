@@ -1,0 +1,6 @@
+env/
+__pycache__/
+*.key
+captura_teclas.txt
+*.mp4
+*.mov
